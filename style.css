@@ -582,3 +582,32 @@ footer {
         gap: 10px;
     }
 }
+.contact-info {
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 30px;
+}
+
+.contact-info a,
+.home-contact a {
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.home-contact {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.home-contact h2 {
+    margin-bottom: 15px;
+}
+
+.home-contact p {
+    margin-bottom: 15px;
+}
+
+.call-button {
+    display: inline-block;
+    text-decoration: none;
+}
